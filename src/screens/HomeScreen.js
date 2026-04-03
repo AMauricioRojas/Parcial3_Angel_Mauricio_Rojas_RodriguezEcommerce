@@ -25,11 +25,11 @@ export default function HomeScreen({ navigation }) {
       <Text style={styles.sectionTitle}>Lo más buscado</Text>
       <View style={styles.featuredContainer}>
         <TouchableOpacity style={styles.productCard} onPress={() => navigation.navigate("ProductList")}>
-          <Image source={{ uri: "https://i.imgur.com/R379sqW.png" }} style={styles.productImage} resizeMode="contain" />
+          <Image source={{ uri: "https://images.unsplash.com/photo-1606813907291-d86efa9b94db" }} style={styles.productImage} resizeMode="contain" />
           <Text style={styles.productName}>Consolas</Text>
         </TouchableOpacity>
         <TouchableOpacity style={styles.productCard} onPress={() => navigation.navigate("ProductList")}>
-          <Image source={{ uri: "https://i.imgur.com/6o8mS7p.png" }} style={styles.productImage} resizeMode="contain" />
+          <Image source={{ uri: "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf" }} style={styles.productImage} resizeMode="contain" />
           <Text style={styles.productName}>Juegos</Text>
         </TouchableOpacity>
       </View>
